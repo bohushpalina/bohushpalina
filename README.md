@@ -6,7 +6,7 @@ Focusing on Backend Development, Computer Graphics, Software Systems, and Applie
 ---
 
 ### Featured Projects & Categories
-*In progress: webservice_library, lab5_web updates*   
+*In progress: lab6_web updates with deploying on render*   
 *New repositories with Computer networks, Database management systems labs*
 
 <details open>
