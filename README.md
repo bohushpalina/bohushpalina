@@ -33,6 +33,15 @@ Focusing on Backend Development, Computer Graphics, Software Systems, and Applie
 
 </details>
 
+
+<details open>
+<summary><b>Operating Systems, Computer Networks & Security</b></summary>
+
+* **[Remote-Authentication-Windows-Linux](https://github.com/bohushpalina/Remote-Authentication-Windows-Linux)** — Coursework project on remote authentication in Windows and Linux environments, including practical assignments, technical documentation, and presentation.
+
+</details>
+
+
 <details open>
 <summary><b>Computer Graphics & Rendering</b></summary>
 
