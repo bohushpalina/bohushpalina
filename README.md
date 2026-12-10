@@ -3,16 +3,20 @@
 Applied Informatics Student at FAMCS BSU (Faculty of Applied Mathematics and Computer Science).
 Focusing on Backend Development, Computer Graphics, Software Systems, and Applied Mathematics.
 
----
+---   
 
 ### Live Demos
-*Working websites you can open right now*
+*Deployed projects you can open right now*
 
 <details open>
 <summary><b>Live Demos</b></summary>
 
-* **[Название сайта](https://ссылка-на-рабочий-сайт)** — что это за сайт и что на нём можно сделать, одной фразой, с основными технологиями. · [Исходный код](https://github.com/bohushpalina/НАЗВАНИЕ-РЕПО)
-* **[Название сайта](https://ссылка-на-рабочий-сайт)** — описание. · [Исходный код](https://github.com/bohushpalina/НАЗВАНИЕ-РЕПО)
+* **[Library — Servlet & Thymeleaf](https://library-servlet-thymeleaf-filters.onrender.com)** — Server-rendered library web app with registration and login, roles (guest, user, admin), search for books and free copies, issuing and returning books, and admin tools for adding books and copies. Java Servlets, Thymeleaf, JPA, Tomcat in Docker, TiDB Cloud. · [Source code](https://github.com/bohushpalina/Library-Servlet-Thymeleaf-Filters)
+* **[Library — Angular](https://library-403f2.web.app/)** — Pixel-art book collection where books open on hover or tap: browse, view details, add, edit and delete books with data stored in Cloud Firestore. Responsive for desktop and mobile. Angular, Firebase Hosting. · [Source code](https://github.com/bohushpalina/Library-project)
+* **[PUBLIX — Periodicals Archive & Editorial Chat](https://websocket-chat-and-site.onrender.com)** — Archive of periodical publications with full CRUD, plus real-time editorial chat rooms with roles: a corrector can write, an editor can manage rooms, delete messages and ban users. Node.js, Express, Socket.IO. · [Source code](https://github.com/bohushpalina/WebSocket-Chat-And-Site)
+* **[Image Metadata Analyzer](https://images-project.onrender.com)** — Upload several images (jpg, gif, tif, bmp, png, pcx) and get a table with size, DPI, color depth and compression method for each one. Files are processed in parallel. Flask, Pillow, Bootstrap 5. · [Source code](https://github.com/bohushpalina/Images_project)
+
+*Sites on Render's free plan fall asleep when idle, so the first load can take up to a minute.*
 
 </details>
 
