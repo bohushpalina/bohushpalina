@@ -23,9 +23,6 @@ Focusing on Backend Development, Computer Graphics, Software Systems, and Applie
 ---
 
 ### Featured Projects & Categories
-*In progress: lab6_web updates with deploying on render*   
-*New private repositories with Computer networks, Database management systems labs*
-*Remote-Authentication-Windows-Linux repo - Upload coursework materials to GitHub.*   
 
 <details open>
 <summary><b>Java & Backend Development</b></summary>
