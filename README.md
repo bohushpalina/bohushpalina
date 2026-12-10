@@ -5,6 +5,19 @@ Focusing on Backend Development, Computer Graphics, Software Systems, and Applie
 
 ---
 
+### Live Demos
+*Working websites you can open right now*
+
+<details open>
+<summary><b>Live Demos</b></summary>
+
+* **[Название сайта](https://ссылка-на-рабочий-сайт)** — что это за сайт и что на нём можно сделать, одной фразой, с основными технологиями. · [Исходный код](https://github.com/bohushpalina/НАЗВАНИЕ-РЕПО)
+* **[Название сайта](https://ссылка-на-рабочий-сайт)** — описание. · [Исходный код](https://github.com/bohushpalina/НАЗВАНИЕ-РЕПО)
+
+</details>
+
+---
+
 ### Featured Projects & Categories
 *In progress: lab6_web updates with deploying on render*   
 *New private repositories with Computer networks, Database management systems labs*
